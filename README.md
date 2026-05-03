@@ -1,4 +1,3 @@
-# Iris-Flower-Data-Analysis-using-KMean-Clustering 1
 # Iris Flower Data Analysis using KMeans Clustering
 
 ## Project Overview
